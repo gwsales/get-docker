@@ -1,5 +1,5 @@
 #!/bin/bash
-set -e
+#set -e
 
 ##
 ## NONET=true ./install.sh
